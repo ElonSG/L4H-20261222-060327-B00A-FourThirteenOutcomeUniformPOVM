@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-060327-B00A-FourThirteenOutcomeUniformPOVM",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ddc0fdd2b18d518f468f7ef4289a8d00edcad5a228078fab9e336eba08ed43fb",
+      "source": {
+        "revision": "f1d287ddef6c64779fe746a553bcc019988b343d",
+        "path": "README.md",
+        "sha256": "81b8503e9ca45061e97f8987453e8afe23919b49a2ddfd5742d31d6462d50366",
+        "authors": [
+          "Barnik Bhaumik",
+          "Abhijith S",
+          "Anil Shaji",
+          "Debashis Saha"
+        ],
+        "locator": "Pages 22–23, Appendix G, Equations G1 through G5 and the final paragraphs",
+        "prior_credit": "Bhaumik, Abhijith, Shaji and Saha give the explicit construction in Appendix G. Codex independently checked the difference set and all algebraic properties, adapting its earlier Appendix D proof method to modulus thirteen."
+      },
+      "reading": {
+        "en": {
+          "statement": "For the perfect difference set modulo thirteen given by zero, one, three and nine, the twelve ordered nonzero differences are exactly the twelve nonzero residues and occur once each. The four computational-basis projectors and the thirteen Fourier effects formed from this set are extremal POVMs with linearly independent effects. Their vectors and measurements have the stated normalization, and their effects are positive multiples of rank-one projectors. Alice’s symmetric outer products are independent and Bob’s are linearly dependent. For the two Bell pairs in the reference state they give exactly uniform statistics on fifty-two outcomes, with probability one over fifty-two for each pair. The outcome counts sum to seventeen. The associated ideal joint min-entropy is log2 52, equal to two plus the base-two logarithm of thirteen.",
+          "title": "Uniform joint statistics from four and thirteen outcome rank-one measurements",
+          "value": "The source gives a concrete construction. The complete Lean proof checks its finite difference table, normalization, positive semidefiniteness, complex linear independence by Fourier inversion, extremality by rank-one support, symmetric-product conditions and the reference joint law. The proof uses the Appendix D Fourier and rank-one support method developed independently earlier in this research session, adapted to the new modulus and scaling."
+        },
+        "zh": {
+          "statement": "模十三的完全差集零、一、三、九给出十二个有序非零差，恰为全部十二个非零剩余类且各出现一次。四个计算基投影及由该差集构造的十三个 Fourier 效应是归一、极端且效应线性无关的秩一 POVM。Alice 的对称外积线性无关，Bob 的线性相关。双 Bell 对参考态上的五十二个联合结果均以五十二分之一的概率出现，两方结果数之和为十七。理想联合最小熵为五十二的二进制对数，等于二加十三的二进制对数。",
+          "title": "四结果与十三结果秩一测量的均匀联合统计",
+          "value": "模十三的完全差集零、一、三、九给出十二个有序非零差，恰为全部十二个非零剩余类且各出现一次。四个计算基投影及由该差集构造的十三个 Fourier 效应是归一、极端且效应线性无关的秩一 POVM。Alice 的对称外积线性无关，Bob 的线性相关。双 Bell 对参考态上的五十二个联合结果均以五十二分之一的概率出现，两方结果数之和为十七。理想联合最小熵为五十二的二进制对数，等于二加十三的二进制对数。"
+        }
+      }
+    }
+  }
 }
