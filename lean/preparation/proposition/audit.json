@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Exactly the four equal index pairs give residue zero.",
+      "clause": "difference",
+      "conclusion": "The six positive differences one, three, nine, two, eight and six and their negatives exhaust the nonzero residues.",
+      "definitions": "The frequency adds twelve times the second exponent modulo thirteen, giving subtraction.",
+      "dependencies": "Finite residue calculation supplies all character frequencies.",
+      "hypotheses": "The four listed exponents use the exact source order.",
+      "nonvacuity": "There are twelve distinct ordered pairs off the diagonal.",
+      "quantifiers": "All sixteen ordered pairs of local coordinates are covered.",
+      "scope_and_credit": "The perfect difference assertion immediately before G3 is retained.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero outcome has every coordinate one half.",
+      "clause": "vectors",
+      "conclusion": "Four squared moduli of one quarter give vector norm one.",
+      "definitions": "Each coordinate uses half a unit phase at its prescribed exponent.",
+      "dependencies": "The Hermitian outer product of a unit vector is a rank one projector.",
+      "hypotheses": "The root is the exponential with angle two pi divided by thirteen.",
+      "nonvacuity": "The factor four over thirteen is strictly positive.",
+      "quantifiers": "All thirteen phase vectors are checked on four coordinates.",
+      "scope_and_credit": "G3 defines the vectors and fixes the scale used by the construction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The diagonal sum has thirteen equal terms of one thirteenth.",
+      "clause": "measurement",
+      "conclusion": "All off diagonal sums vanish by character orthogonality.",
+      "definitions": "Measurement means positive semidefinite effects summing to identity.",
+      "dependencies": "The geometric sum in G5 uses distinct exponents modulo thirteen.",
+      "hypotheses": "The first family uses basis projectors and the second uses weighted unit projectors.",
+      "nonvacuity": "There are four nonzero basis effects and thirteen nonzero Fourier effects.",
+      "quantifiers": "Both fixed families range over their full outcome sets.",
+      "scope_and_credit": "G1 through G5 provide the two normalized measurements.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Diagonal entries supply the zero frequency separately.",
+      "clause": "independence",
+      "conclusion": "Fourier inversion forces every coefficient to vanish.",
+      "definitions": "The coefficients in a vanishing linear combination give Fourier values at the differences.",
+      "dependencies": "The finite Fourier matrix is invertible since the root is primitive.",
+      "hypotheses": "Every frequency occurs among the matrix entries.",
+      "nonvacuity": "Each computational projector isolates one diagonal coefficient.",
+      "quantifiers": "Each family is tested for independence over the complex numbers.",
+      "scope_and_credit": "The argument below G5 uses complex coefficients as in the target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The trivial decomposition into equal families satisfies the implication.",
+      "clause": "extremality",
+      "conclusion": "Positive summands lie on the same rank one supports and normalization fixes their weights.",
+      "definitions": "The midpoint property characterizes extreme points of this convex set.",
+      "dependencies": "Independence eliminates all deviations of the scalar weights.",
+      "hypotheses": "The effects are rank one and linearly independent.",
+      "nonvacuity": "Both families sum to identity and have no zero support vectors.",
+      "quantifiers": "All pairs of normalized positive families with the prescribed midpoint are tested.",
+      "scope_and_credit": "The target expresses the extremality conclusion of the final paragraph.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A four by four symmetric matrix has only ten free entries.",
+      "clause": "symmetric",
+      "conclusion": "The first family is independent and the thirteen symmetric matrices are dependent.",
+      "definitions": "The entries multiply two vector coordinates without conjugation.",
+      "dependencies": "Dimension ten excludes thirteen independent symmetric outer products.",
+      "hypotheses": "The basis vectors are real and the Fourier scaling is nonzero.",
+      "nonvacuity": "Four distinct basis diagonal units span four independent directions.",
+      "quantifiers": "Both symmetric families are compared over the complex field.",
+      "scope_and_credit": "The dependence statement and role exchange below G5 are accounted for.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Transposition does not change the diagonal even at nonreal phases.",
+      "clause": "uniform",
+      "conclusion": "Every selected diagonal entry is one thirteenth so the joint probability is one over fifty two.",
+      "definitions": "The joint expression takes one quarter of the trace with the transposed second effect.",
+      "dependencies": "The transpose trace formula is stated at the opening of Appendix G.",
+      "hypotheses": "The reference state consists of two Bell pairs in dimension four.",
+      "nonvacuity": "All fifty two probabilities sum to one and the counts sum to seventeen.",
+      "quantifiers": "Four choices of the first outcome cross thirteen choices of the second.",
+      "scope_and_credit": "The uniform law and equality in the count bound are both captured.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "There are no zero probabilities calling for an endpoint convention.",
+      "clause": "entropy",
+      "conclusion": "Factoring fifty two as four times thirteen gives the claimed identity.",
+      "definitions": "Natural logarithms divided by log two implement binary units.",
+      "dependencies": "The logarithm multiplication law gives the exact value without rounding.",
+      "hypotheses": "The probability is positive and the base exceeds one.",
+      "nonvacuity": "The common probability is also the maximum probability.",
+      "quantifiers": "The entropy expression uses the fixed common probability of every outcome.",
+      "scope_and_credit": "The final sentence reports the same ideal entropy with a rounded decimal.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b89fc934912d7fa7cd5e33a47ddc7b26cecb243382d5489504b999896b524359",
+  "repository": "lean4human/L4H-20261222-060327-B00A-FourThirteenOutcomeUniformPOVM",
+  "reviewer_operation": "site-review-RAgWCrk7bVbb1IN4arDaRCG1a1rnQqbULLuXUj8Ue0E",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The six positive differences one, three, nine, two, eight and six and their negatives exhaust the nonzero residues. Four squared moduli of one quarter give vector norm one. All off diagonal sums vanish by character orthogonality. Fourier inversion forces every coefficient to vanish. Positive summands lie on the same rank one supports and normalization fixes their weights. The first family is independent and the thirteen symmetric matrices are dependent. Every selected diagonal entry is one thirteenth so the joint probability is one over fifty two. Factoring fifty two as four times thirteen gives the claimed identity.",
+  "source_digest": "81b8503e9ca45061e97f8987453e8afe23919b49a2ddfd5742d31d6462d50366",
+  "target_id": "proposition"
+}
